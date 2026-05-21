@@ -36,12 +36,13 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-nextjs-${{ hashFiles('**/yarn.lock') }}-
       - name: Install dependencies
-        run: yarn
+        run: node .yarn/releases/yarn-3.6.1.cjs install --immutable
         env:
           HUSKY: '0'
       - name: Build static site
-        run: yarn build
+        run: node .yarn/releases/yarn-3.6.1.cjs build
         env:
+          INIT_CWD: ${{ github.workspace }}
           EXPORT: 1
           UNOPTIMIZED: 1
           BASE_PATH: ${{ steps.configurepages.outputs.base_path }}
