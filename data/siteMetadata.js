@@ -1,19 +1,19 @@
 /** @type {import("pliny/config").PlinyConfig } */
 const siteMetadata = {
-  title: 'Kerwin1640 的博客',
-  author: 'Kerwin1640',
-  headerTitle: 'Kerwin1640',
+  title: 'garry7889 的博客',
+  author: 'Garry',
+  headerTitle: 'garry7889',
   description: '记录学习、开发与生活的个人博客',
   language: 'zh-cn',
   theme: 'system', // system, dark or light
-  // 部署后请改为实际域名，例如 GitHub Pages: https://kerwin1640.github.io/Kerwin1640-s-blog-main
-  siteUrl: 'https://kerwin1640.github.io/Kerwin1640-s-blog-main',
-  siteRepo: 'https://github.com/Kerwin1640/Kerwin1640-s-blog-main',
+  // GitHub Pages: https://garry7889.github.io/Garry-Blog/
+  siteUrl: 'https://garry7889.github.io/Garry-Blog',
+  siteRepo: 'https://github.com/garry7889/Garry-Blog',
   siteLogo: `${process.env.BASE_PATH || ''}/static/images/logo.png`,
   socialBanner: `${process.env.BASE_PATH || ''}/static/images/twitter-card.png`,
   // 填写后页脚会显示邮箱图标，格式: mailto:your@email.com
   email: '',
-  github: 'https://github.com/Kerwin1640',
+  github: 'https://github.com/garry7889',
   // 按需取消注释并填写
   // x: 'https://x.com/Kerwin1640',
   // twitter: 'https://twitter.com/Kerwin1640',
